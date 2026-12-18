@@ -11,6 +11,8 @@ design revisions available from the project's current workspace.
 - `03_Mechanical/R03_Complete_Motor/`: complete 32-coil, 64-magnet assembly, editable Blender design, printable files, BOM, and validation report.
 - `03_Mechanical/R04_Exoskeleton/`: bolt-together honeycomb housing for the R03 motor. Eight unique printable components, modular frame, removable panels, Blender source, previews, BOM and checks.
 
+- `03_Mechanical/R05_Electromagnet_Study/`: prototype 37-rod hex-core electromagnet and direct-wound coil study; sectional drawings, winding options, calculations and rendering sources. Not integrated into R03/R04 CAD.
+
 All mechanical dimensions are in millimetres. Use each revision's README and
 STL filename quantities. The project is a prototype; no operating speed,
 magnet retention, electrical, temperature, stiffness or fragment containment
