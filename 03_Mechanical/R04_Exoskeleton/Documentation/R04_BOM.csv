@@ -1,0 +1,18 @@
+Item,Quantity,Specification / note
+01_R04_Reinforced_Skid,1,"Printed polymer; verify material, fit and load"
+02_R04_End_Portal,2,"Printed polymer; verify material, fit and load"
+03_R04_Tie_Rail,8,"Printed polymer; verify material, fit and load"
+04_R04_Side_Honeycomb,2,"Printed polymer; verify material, fit and load"
+05_R04_Roof_Honeycomb,1,"Printed polymer; verify material, fit and load"
+06_R04_Bevel_Honeycomb,2,"Printed polymer; verify material, fit and load"
+07_R04_End_Honeycomb,2,"Printed polymer; verify material, fit and load"
+08_R04_AI_Pulse_Nameplate,2,"Printed polymer; verify material, fit and load"
+M4 heat-set inserts,16,"Provisional 5.4 mm pocket, 8 mm deep; verify chosen insert"
+M4 rail bolts,16,M4 x 18 mm nominal; verify insert engagement
+M4 base/portal bolts,8,Through bolts and washers/nuts; verify length
+M3 heat-set inserts,40,24 in rails + 16 in end portals; provisional 4.5 x 5 mm
+M3 panel screws,40,M3 x 8 mm nominal; confirm fit
+M3 badge fasteners,4,M3 through bolts/nuts or short screws with suitable thread engagement
+Register shims,6,fit shimmed three-point stator rim registers per actual fit
+R03 motor assembly,1,Original 32 coils / 64 magnets; unchanged
+Suitable independent containment,1,Required before powered operation; printed vents are not containment

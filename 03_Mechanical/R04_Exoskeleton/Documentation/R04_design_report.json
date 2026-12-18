@@ -1,0 +1,104 @@
+{
+  "revision": "R04",
+  "interface": "R03",
+  "r03_loaded": true,
+  "qualification": "Nominal geometry and topology only; no FEA, physical fit, operating-speed or containment rating.",
+  "outer_dimensions_mm": [
+    151.8,
+    185.65,
+    178.0
+  ],
+  "register_radial_clearance_mm": 0.3,
+  "register_axial_shim_mm": 0.25,
+  "parts": [
+    {
+      "name": "01_R04_Reinforced_Skid",
+      "quantity": 1,
+      "volume_mm3": 214878.474,
+      "hex_openings": 0,
+      "print_dimensions_mm": [
+        151.8,
+        180.0,
+        8.0
+      ]
+    },
+    {
+      "name": "02_R04_End_Portal",
+      "quantity": 2,
+      "volume_mm3": 129055.837,
+      "hex_openings": 0,
+      "print_dimensions_mm": [
+        180.0,
+        166.0,
+        30.4
+      ]
+    },
+    {
+      "name": "03_R04_Tie_Rail",
+      "quantity": 8,
+      "volume_mm3": 16647.926,
+      "hex_openings": 0,
+      "print_dimensions_mm": [
+        119.8,
+        12.0,
+        12.0
+      ]
+    },
+    {
+      "name": "04_R04_Side_Honeycomb",
+      "quantity": 2,
+      "volume_mm3": 52025.994,
+      "hex_openings": 81,
+      "print_dimensions_mm": [
+        119.8,
+        148.0,
+        4.0
+      ]
+    },
+    {
+      "name": "05_R04_Roof_Honeycomb",
+      "quantity": 1,
+      "volume_mm3": 43163.735,
+      "hex_openings": 115,
+      "print_dimensions_mm": [
+        119.8,
+        144.0,
+        4.0
+      ]
+    },
+    {
+      "name": "06_R04_Bevel_Honeycomb",
+      "quantity": 2,
+      "volume_mm3": 11179.652,
+      "hex_openings": 6,
+      "print_dimensions_mm": [
+        119.8,
+        25.456,
+        4.0
+      ]
+    },
+    {
+      "name": "07_R04_End_Honeycomb",
+      "quantity": 2,
+      "volume_mm3": 58254.981,
+      "hex_openings": 204,
+      "print_dimensions_mm": [
+        168.0,
+        156.0,
+        4.0
+      ]
+    },
+    {
+      "name": "08_R04_AI_Pulse_Nameplate",
+      "quantity": 2,
+      "volume_mm3": 6208.049,
+      "hex_openings": 0,
+      "print_dimensions_mm": [
+        102.0,
+        20.0,
+        3.9
+      ]
+    }
+  ],
+  "r03_surface_intersection_candidates": []
+}
