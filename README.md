@@ -4,6 +4,10 @@ Experimental horizontal-shaft radial-flux pulse motor, CAD and printable hardwar
 The repository is intentionally public. This archive contains the mechanical
 design revisions available from the project's current workspace.
 
+## Project website
+
+The [project webpage source](index.html) provides a browsable engineering archive, drawings, BOM tables and searchable file inventory. The site is designed for GitHub Pages (main branch, root folder). Regenerate it after revisions with `python website/build.py`.
+
 ## Mechanical revisions
 
 - `03_Mechanical/R01_Axial_Rotors/`: initial axial-magnet rotor Blender script.
