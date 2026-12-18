@@ -1,0 +1,130 @@
+{
+  "revision": "R06",
+  "based_on": "R05 direct-wound option B; commits 93ccc54b and R03/R04 references",
+  "units": "mm unless stated",
+  "core": {
+    "rod_count": 37,
+    "rod_diameter": 1.5875,
+    "rod_length": 40,
+    "assumed_insulation_radial": 0.01,
+    "coated_pitch": 1.6075,
+    "bare_corner_envelope": 11.112499999999999,
+    "coated_corner_envelope": 11.2525,
+    "wrapped_AF": 10.46031501950091,
+    "flange_bore_AF": 10.8
+  },
+  "winding": {
+    "layers": 14,
+    "turns_per_layer": [
+      94,
+      94,
+      94,
+      94,
+      94,
+      94,
+      94,
+      94,
+      93,
+      93,
+      93,
+      93,
+      93,
+      93
+    ],
+    "total_turns": 1310,
+    "assumed_wire_OD": 0.28,
+    "winding_window": 33,
+    "max_corner_envelope": 19.5925,
+    "explicit_polyline_wire_m_excluding_leadouts": 62.656,
+    "estimated_DCR_20C_ohm_excluding_leads": 21.32,
+    "R05_nominal_wire_m": 62.2,
+    "R05_nominal_DCR_20C_ohm": 21.1
+  },
+  "mounting": {
+    "foot_bottom_z": -13,
+    "M3_hole_diameter": 3.3,
+    "front_hole_x": 5.75,
+    "rear_hole_x": 40.5,
+    "hole_y": [
+      -7,
+      7
+    ],
+    "rear_magnet_well_D": 15.3,
+    "magnet_count": 4,
+    "magnet_D": 15,
+    "magnet_thickness": 3,
+    "stack_length": 12,
+    "magnet_stack_x": [
+      40,
+      52
+    ],
+    "cap_x": [
+      52.4,
+      54.6
+    ],
+    "cap_axial_allowance": 0.4,
+    "cap_screws": "3 \u00d7 M2 (pilot \u00d81.7, cap clearance \u00d82.2); length selected after physical fit"
+  },
+  "integration": {
+    "rotor_face_radius": 37,
+    "core_face_radius": 38.75,
+    "aligned_face_gap": 1.75,
+    "R03_swept_clearance_reference": 0.65,
+    "module_length": 54.6,
+    "max_radial_envelope_diameter": 187.99,
+    "old_stator_OD": 140,
+    "new_reference_OD": 200,
+    "status": "fit study only; new stator, bearing support, enclosure and balancing required"
+  },
+  "stl_mesh_validation": [
+    {
+      "file": "P01_Front_Flange.stl",
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 943.568,
+      "triangles": 1420,
+      "print_size_mm": [
+        24.0,
+        22.0,
+        7.01
+      ]
+    },
+    {
+      "file": "P02_Rear_Magnet_Carrier.stl",
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 3721.261,
+      "triangles": 2810,
+      "print_size_mm": [
+        24.0,
+        22.0,
+        15.91
+      ]
+    },
+    {
+      "file": "P03_Retaining_Cap.stl",
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 601.908,
+      "triangles": 1424,
+      "print_size_mm": [
+        22.0,
+        22.0,
+        2.2
+      ]
+    },
+    {
+      "file": "P04_Hex_Bore_Fit_Coupon.stl",
+      "nonmanifold_edges": 0,
+      "components": 1,
+      "volume_mm3": 2450.673,
+      "triangles": 100,
+      "print_size_mm": [
+        56.0,
+        20.0,
+        3.0
+      ]
+    }
+  ],
+  "qualification": "Unvalidated prototype; dielectric, thermal, magnetic, dynamic and fastener retention checks outstanding. Print and measure coupon first. No RPM/current rating."
+}

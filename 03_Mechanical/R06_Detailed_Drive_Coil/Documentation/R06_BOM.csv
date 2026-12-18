@@ -1,0 +1,11 @@
+Item,Description,Per coil,Eight coils,Notes
+Core rod,ER70S-6 TIG Ø1.5875 ×40 mm,37,296,Individually electrically insulated
+Wire,30 AWG enamelled copper,62.66,501.25,m excluding lead allowance and winding scrap
+Dielectric,0.25 mm radial wrap,1,8,Actual measured thickness and thermal class TBD
+Back magnet,NdFeB Ø15×3 mm,4,32,Backing stack polarity TBD; flush core interface
+P01,Front flange / integrated mount,1,8,Printed
+P02,Rear carrier / integrated mount,1,8,Printed
+P03,Retaining cap,1,8,Printed
+P04,Fit coupon,1,1,Print once per printer/material/process
+Hardware,M3 mounting screw,4,32,Length TBD with stator plate
+Hardware,M2 cap screw,3,24,Length and thread engagement TBD

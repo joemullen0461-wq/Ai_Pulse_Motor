@@ -17,6 +17,8 @@ The [project webpage source](index.html) provides a browsable engineering archiv
 
 - `03_Mechanical/R05_Electromagnet_Study/`: prototype 37-rod hex-core electromagnet and direct-wound coil study; sectional drawings, winding options, calculations and rendering sources. Not integrated into R03/R04 CAD.
 
+- `03_Mechanical/R06_Detailed_Drive_Coil/`: detailed R05 direct-wound drive-coil implementation, explicit 1,310 turns, 37 insulated rods, four backing magnets, printable flange/retainer parts and eight-pole fit study. Requires new drive stator and housing integration.
+
 All mechanical dimensions are in millimetres. Use each revision's README and
 STL filename quantities. The project is a prototype; no operating speed,
 magnet retention, electrical, temperature, stiffness or fragment containment

@@ -1,0 +1,15 @@
+R06 CAD verification — Blender 4.3.2
+Native file loaded successfully. Four named scenes verified. 1,310 turns
+verified as sum of the 14 editable winding layer turn_count attributes.
+Separate core rod count: 37; rear magnet count: 4.
+
+Independent binary STL inspection (5-decimal coordinate matching):
+P01_Front_Flange.stl         1420 triangles    0 edge-incidence errors
+P02_Rear_Magnet_Carrier.stl   2810 triangles    0 edge-incidence errors
+P03_Retaining_Cap.stl        1424 triangles    0 edge-incidence errors
+P04_Hex_Bore_Fit_Coupon.stl    100 triangles    0 edge-incidence errors
+Each exported solid has one connected component and positive mesh volume.
+See R06_design_report.json for bounds and volumes.
+
+Verification is geometric only. No physical test, electromagnetic model,
+thermal/current rating, operational retention validation or RPM rating.
