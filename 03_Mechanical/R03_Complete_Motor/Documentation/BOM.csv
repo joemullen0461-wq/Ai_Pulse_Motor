@@ -1,0 +1,18 @@
+Part,Quantity,Specification / status
+01_Drive_Rotor,1,3D printed; fit validation required
+02_Generator_Cup,1,3D printed; fit validation required
+03_Generator_Stator,1,3D printed; fit validation required
+04_Drive_Stator,1,3D printed; fit validation required
+05_Common_Base,1,3D printed; fit validation required
+06_Generator_Bobbin,24,3D printed; fit validation required
+07_Drive_Bobbin_4Mag_Sleeve,8,3D printed; fit validation required
+08_Fit_Coupon,1,3D printed; fit validation required
+Magnet,64,15 x 3 mm disc neodymium; grade and polarity TBD
+Iron core,32,5.0 mm diameter x 12.5 mm soft iron rod (proposed)
+Axle,1,"3.0 mm stainless rod, 100.0 mm reference cut length"
+Bearings,2,"3 mm ID x 8 mm OD, width assumed 4 mm"
+Shaft collars,2,"3 mm ID, commercial hardware; dimensions to verify"
+Retaining pins,64,"1.2 mm suitable wire/pin, cut to bridge tab slots"
+Mount fasteners,4,"M4 through bolts/nuts/washers, length fit to assembly"
+Copper winding wire,32,Coil wound on each bobbin; gauge and turns TBD
+Shims and adhesive,1,Calibrate radial tab positions and approved magnet/core retention

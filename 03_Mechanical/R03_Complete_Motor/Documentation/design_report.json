@@ -1,0 +1,123 @@
+{
+  "revision": "R03",
+  "printable_parts": [
+    {
+      "name": "01_Drive_Rotor",
+      "quantity": 1,
+      "mesh_volume_mm3": 75981.04,
+      "dimensions_mm": [
+        74.0,
+        74.0,
+        19.0
+      ]
+    },
+    {
+      "name": "02_Generator_Cup",
+      "quantity": 1,
+      "mesh_volume_mm3": 60061.463,
+      "dimensions_mm": [
+        74.0,
+        74.0,
+        29.0
+      ]
+    },
+    {
+      "name": "03_Generator_Stator",
+      "quantity": 1,
+      "mesh_volume_mm3": 98022.577,
+      "dimensions_mm": [
+        140.0,
+        144.0,
+        18.0
+      ]
+    },
+    {
+      "name": "04_Drive_Stator",
+      "quantity": 1,
+      "mesh_volume_mm3": 100844.975,
+      "dimensions_mm": [
+        140.0,
+        144.0,
+        18.0
+      ]
+    },
+    {
+      "name": "05_Common_Base",
+      "quantity": 1,
+      "mesh_volume_mm3": 110688.932,
+      "dimensions_mm": [
+        156.0,
+        119.0,
+        6.0
+      ]
+    },
+    {
+      "name": "06_Generator_Bobbin",
+      "quantity": 24,
+      "mesh_volume_mm3": 941.484,
+      "dimensions_mm": [
+        25.8,
+        14.0,
+        11.8
+      ]
+    },
+    {
+      "name": "07_Drive_Bobbin_4Mag_Sleeve",
+      "quantity": 8,
+      "mesh_volume_mm3": 1730.69,
+      "dimensions_mm": [
+        27.6,
+        17.6,
+        23.8
+      ]
+    },
+    {
+      "name": "08_Fit_Coupon",
+      "quantity": 1,
+      "mesh_volume_mm3": 8266.405,
+      "dimensions_mm": [
+        92.0,
+        25.0,
+        5.0
+      ]
+    }
+  ],
+  "assembly": {
+    "shaft_horizontal": true,
+    "shaft_diameter_mm": 3.0,
+    "shaft_length_reference_mm": 100.0,
+    "bearing_od_mm": 8.0,
+    "bearing_width_assumed_mm": 4.0,
+    "rotor_od_mm": 76.2,
+    "rotor_gap_mm": 25.4,
+    "generator_base_mm": 10.0,
+    "generator_rim_mm": 19.0,
+    "drive_thickness_mm": 19.0,
+    "plate_diameter_mm": 140.0,
+    "base_dimensions_mm": [
+      119.0,
+      156.0,
+      6.0
+    ]
+  },
+  "counts": {
+    "inner_generator_coils": 8,
+    "outer_generator_coils": 16,
+    "drive_coils": 8,
+    "iron_cores": 32,
+    "magnets": 64
+  },
+  "nominal_clearances_mm": {
+    "inner_core_to_swept_envelope": 0.597,
+    "outer_core_to_swept_envelope": 0.65,
+    "inner_core_to_aligned_pole_face": 0.7,
+    "outer_core_to_aligned_pole_face": 1.75,
+    "inner_flange_to_swept_envelope": 1.362,
+    "adjacent_inner_bobbins": 0.689,
+    "adjacent_outer_bobbins": 1.974,
+    "adjacent_magnet_edges": 9.868,
+    "rotor_to_stator_axial": 0.8
+  },
+  "qualification": "CAD topology and nominal geometry checks only; no operating RPM or retention qualification.",
+  "placement_validation": "32 radial core axes, actual mesh swept clearances and all 32 backing magnet axes/positions verified."
+}
